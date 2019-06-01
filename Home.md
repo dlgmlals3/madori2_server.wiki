@@ -6,6 +6,4 @@ git clone git@github.com:dlgmlals3/madori2_server.git
 
 git clone git@github.com:dlgmlals3/madori2_client.git
 
-스크린샷 2019-06-01 오후 5.13.19
-
-스크린샷 2019-06-01 오후 5.13.42
+http://218.38.52.30:8082/
